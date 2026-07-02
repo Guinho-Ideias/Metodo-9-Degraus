@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Super Estratégia 9 Degraus</title>
+    <style>
+        /* Estética Profissional e Limpa */
+        :root {
+            --primary-bg: #e25822; 
+            --header-bg: #00bfff; 
+            --text-dark: #2c3e50;
+            --btn-cadastro: #27ae60;
+            --btn-hover: #2ecc71;
+        }
+
+        body {
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background-color: #fcecdb;
+            color: var(--text-dark);
+            margin: 0;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background-color: #fcecdb;
+        }
+
+        .header-title {
+            background-color: var(--primary-bg);
+            color: #000;
+            text-align: center;
+            padding: 15px;
+            font-size: 28px;
+            font-weight: 900;
+            text-transform: uppercase;
+            border: 2px solid #000;
+            margin-bottom: 20px;
+        }
+
+        /* Área do Botão de Cadastro */
+        .cta-section {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .btn-cadastro {
+            display: inline-block;
+            background-color: var(--btn-cadastro);
+            color: #fff;
+            text-decoration: none;
+            font-size: 22px;
+            font-weight: 900;
+            padding: 15px 40px;
+            border: 2px solid #000;
+            border-radius: 8px;
+            text-transform: uppercase;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+            transition: all 0.3s ease;
+            animation: pulse 2s infinite;
+        }
+
+        .btn-cadastro:hover {
+            background-color: var(--btn-hover);
+            transform: scale(1.05);
+        }
+
+        @keyframes pulse {
+            0% { box-shadow: 0 0 0 0 rgba(39, 174, 96, 0.7); }
+            70% { box-shadow: 0 0 0 15px rgba(39, 174, 96, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(39, 174, 96, 0); }
+        }
+
+        .config-panel {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            background-color: #fff;
+            padding: 15px;
+            border: 2px solid #000;
+            margin-bottom: 20px;
+            flex-wrap: wrap;
+        }
+
+        .input-group {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-weight: bold;
+        }
+
+        select, input[type="number"] {
+            padding: 8px;
+            font-size: 16px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+
+        .content-wrapper {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .table-section {
+            flex: 1;
+            min-width: 350px;
+        }
+
+        .image-section {
+            flex: 1;
+            min-width: 350px;
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+        }
+
+        .image-section img {
+            max-width: 100%;
+            border-radius: 15px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            border: 2px solid #000;
+            background-color: #fff;
+            text-align: center;
+            font-weight: bold;
+        }
+
+        th, td {
+            border: 1px solid #000;
+            padding: 8px;
+        }
+
+        .t-header-yellow { background-color: #ffff00; }
+        .t-header-red { background-color: #ff0000; color: #fff; }
+        .t-header-orange { background-color: #d35400; color: #fff; }
+        .t-header-magenta { background-color: #ff00ff; color: #fff; }
+        .t-header-green { background-color: #00cc66; color: #fff; }
+
+        .row-even { background-color: #99ff99; }
+        .row-odd { background-color: #ffcccc; }
+
+        .banca-display {
+            display: flex;
+            border: 2px solid #000;
+            margin-bottom: 10px;
+            font-weight: bold;
+            font-size: 18px;
+        }
+
+        .banca-label {
+            background-color: var(--header-bg);
+            padding: 10px;
+            flex: 1;
+            text-align: center;
+            border-right: 2px solid #000;
+        }
+
+        .banca-value {
+            background-color: #fff;
+            padding: 10px;
+            flex: 1;
+            text-align: center;
+            color: #ff0000;
+        }
+
+        .footer-note {
+            background-color: #0b224c;
+            color: #fff;
+            text-align: center;
+            padding: 15px;
+            border: 2px solid #000;
+            margin-top: 15px;
+            font-family: 'Times New Roman', Times, serif;
+            font-size: 16px;
+            line-height: 1.5;
+            text-transform: uppercase;
+        }
+
+        .disclaimer {
+            font-size: 12px;
+            color: #555;
+            text-align: center;
+            margin-top: 20px;
+            padding: 10px;
+            border-top: 1px solid #ccc;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="header-title">
+        Super Estratégia 9 Degraus Do Guinho Vela Vermelha
+    </div>
+
+    <!-- Botão de Cadastro Adicionado Aqui -->
+    <div class="cta-section">
+        <a href="https://betou.bet.br?ref=cce4325d10d6" target="_blank" class="btn-cadastro">
+            Crie sua conta na Betou e opere comigo!
+        </a>
+    </div>
+
+    <div class="config-panel">
+        <div class="input-group">
+            <label for="bancaSelect">Escolha a Banca:</label>
+            <select id="bancaSelect" onchange="calcularEstrategia()">
+                <option value="45">Banca 1 (R$ 45,00) - R$ 1 por degrau</option>
+                <option value="90" selected>Banca 2 (R$ 90,00) - R$ 2 por degrau</option>
+                <option value="135">Banca 3 (R$ 135,00) - R$ 3 por degrau</option>
+            </select>
+        </div>
+        <div class="input-group">
+            <label for="velaInput">Alvo (Vela 10x a 15x):</label>
+            <input type="number" id="velaInput" value="15" min="10" max="15" onchange="calcularEstrategia()">
+        </div>
+    </div>
+
+    <div class="content-wrapper">
+        <div class="table-section">
+            <div class="banca-display">
+                <div class="banca-label">Banca Inicial</div>
+                <div class="banca-value" id="bancaTotalDisplay">R$ 90,00</div>
+            </div>
+
+            <table id="tabelaEstrategia">
+                <thead>
+                    <tr>
+                        <th class="t-header-yellow">Tentativas</th>
+                        <th class="t-header-red">Gasto</th>
+                        <th class="t-header-orange">Gasto acumulado</th>
+                        <th class="t-header-magenta">Vela <span id="velaTitleValue">15</span></th>
+                        <th class="t-header-green">Seu Lucro</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <!-- Gerado pelo JS -->
+                </tbody>
+            </table>
+
+            <div class="footer-note">
+                Uma bela estratégia para buscar as velas rosas<br>
+                que são as velas 10x pra cima. Quando você ganhar<br>
+                se desejar continuar continui do 1 em diante. No<br>
+                maximo 2 velas rosas já podera sair e sacar seu<br>
+                lucro! Boa sorte!!!
+            </div>
+        </div>
+
+        <div class="image-section">
+            <a href="https://imgbb.com/">
+                <img src="https://i.ibb.co/tpSXb8Kv/capa.jpg" alt="Guia Estratégico 9 Degraus" border="0">
+            </a>
+        </div>
+    </div>
+
+    <!-- Aviso de Risco -->
+    <div class="disclaimer">
+        <strong>Aviso de Responsabilidade:</strong> Esta é uma ferramenta matemática para gestão de bancas e não garante lucros. Jogos do tipo "Crash" envolvem alto risco financeiro. Opere com responsabilidade e utilize apenas valores que não farão falta no seu orçamento diário. Somente para maiores de 18 anos.
+    </div>
+</div>
+
+<script>
+    function formatarMoeda(valor) {
+        return "R$ " + valor.toFixed(2).replace('.', ',');
+    }
+
+    function calcularEstrategia() {
+        const banca = parseInt(document.getElementById('bancaSelect').value);
+        let velaAlvo = parseFloat(document.getElementById('velaInput').value);
+        
+        if (velaAlvo < 10) velaAlvo = 10;
+        if (velaAlvo > 15) velaAlvo = 15;
+        document.getElementById('velaInput').value = velaAlvo;
+
+        document.getElementById('bancaTotalDisplay').innerText = formatarMoeda(banca);
+        document.getElementById('velaTitleValue').innerText = velaAlvo;
+
+        let multiplicadorDegrau = 1; 
+        if (banca === 90) multiplicadorDegrau = 2;
+        if (banca === 135) multiplicadorDegrau = 3;
+
+        const tbody = document.querySelector('#tabelaEstrategia tbody');
+        tbody.innerHTML = '';
+        
+        let acumulado = 0;
+
+        for (let tentativa = 1; tentativa <= 9; tentativa++) {
+            let gastoAtual = tentativa * multiplicadorDegrau;
+            acumulado += gastoAtual;
+            
+            let valorBrutoVela = gastoAtual * velaAlvo;
+            let lucroLiquido = valorBrutoVela - acumulado;
+
+            let tr = document.createElement('tr');
+            tr.className = tentativa % 2 === 0 ? 'row-even' : 'row-odd';
+            
+            tr.innerHTML = `
+                <td>${tentativa}</td>
+                <td>${formatarMoeda(gastoAtual)}</td>
+                <td>${formatarMoeda(acumulado)}</td>
+                <td>${formatarMoeda(valorBrutoVela)}</td>
+                <td>${formatarMoeda(lucroLiquido)}</td>
+            `;
+            
+            tbody.appendChild(tr);
+        }
+    }
+
+    window.onload = calcularEstrategia;
+</script>
+
+</body>
+</html>
